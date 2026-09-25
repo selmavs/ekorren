@@ -5,6 +5,7 @@
     --color-accent: #FF8A42;
     --color-heading: #E9F0E9;
     --color-text: #9CA19C;
+    --color-border: #39443E;
 }
 
 * {
@@ -15,5 +16,38 @@
 
 body {
     background: var(--color-bg);
+    color: var(--color-text);
+    font-family: "Karla", sans-serif;
 }
 
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 4rem;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.logo-text p:first-of-type {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: var(--color-heading);
+}
+
+.logo-text p:last-of-type {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 1.05rem;
+    color: var(--color-text);
+}
