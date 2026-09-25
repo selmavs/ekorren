@@ -1,7 +1,19 @@
 /* GENERAL */
+:root {
+    --color-bg: #1A211D;
+    --color-secondary-bg: #20281F;
+    --color-accent: #FF8A42;
+    --color-heading: #E9F0E9;
+    --color-text: #9CA19C;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+body {
+    background: var(--color-bg);
 }
 
