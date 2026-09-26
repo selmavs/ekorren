@@ -108,7 +108,7 @@ nav a {
 }
 
 .hero-content p {
-    font-size: 1.25rem;
+    font-size: 1.3rem;
     line-height: 1.6;
 }
 
@@ -118,9 +118,9 @@ nav a {
 }
 
 .hero-cta a {
-    padding: 0.8rem 1.2rem;
+    padding: 0.8rem 1.5rem;
     border-radius: 10px;
-    font-weight: 600;
+    font-weight: 700;
 }
 
 .hero-cta a:first-child {
@@ -211,7 +211,7 @@ nav a {
     align-self: flex-start;
     padding: 0.8rem 1.5rem;
     border-radius: 10px;
-    font-weight: 600;
+    font-weight: 700;
 }
 
 /* FOOTER */
