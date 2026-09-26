@@ -111,16 +111,22 @@ nav a {
     left: 20px;
 }
 
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
 .hero-content h1 {
     text-transform: uppercase;
     font-size: 2.5rem;
     color: var(--color-heading);
-    margin-bottom: 1rem;
 }
 
 .hero-content p {
     font-size: 1.3rem;
-    line-height: 1.6;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
 }
 
 .hero-cta {
