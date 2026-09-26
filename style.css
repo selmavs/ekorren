@@ -51,14 +51,14 @@ header {
 }
 
 .logo-text p:first-of-type {
-    font-size: 1.6rem;
+    font-size: 1.5rem;
     text-transform: uppercase;
     color: var(--color-heading);
     margin-bottom: 0.1rem;
 }
 
 .logo-text p:last-of-type {
-    font-size: 0.8rem;
+    font-size: 0.75rem;
     text-transform: uppercase;
 }
 
@@ -247,7 +247,15 @@ footer {
 @media screen and (min-width: 768px) {
     header {
         justify-content: space-between;
-        padding: 1.5rem 3rem;
+        padding: 1.5rem 4rem;
+    }
+
+    nav ul {
+        gap: 2.5rem;
+    }
+
+    nav a {
+        font-size: 1.05rem;
     }
 
     .container {
