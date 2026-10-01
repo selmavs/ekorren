@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ekorren Cykelverkstad & Uthyrning</title>
+    <title>Ekorren - Cykelverkstad &amp; Uthyrning</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
@@ -40,9 +40,9 @@
                 </g>
             </svg>
 
-            <div class="logo-text">
-                <p>Ekorren</p>
-                <p>Cykelverkstad & uthyrning</p>
+            <div class="logo__text">
+                <p class="logo__name">Ekorren</p>
+                <p class="logo__service">Cykelverkstad &amp; uthyrning</p>
             </div>
         </div>
 
@@ -59,8 +59,8 @@
     <main>
         <div class="container">
             <section class="hero">
-                <div class="hero-image">
-                    <p class="hero-image-text">Öppet idag 10-18</p>
+                <div class="hero__image">
+                    <p class="hero__image-text">Öppet idag 10-18</p>
                     <svg width="236px" height="236px" viewBox="0 0 48 48" aria-hidden="true" fill="none"
                         xmlns="http://www.w3.org/2000/svg" transform="matrix(-1, 0, 0, 1, 0, 0)">
                         <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
@@ -85,54 +85,55 @@
                     </svg>
                 </div>
 
-                <div class="hero-content">
+                <div class="hero__content">
                     <h1>Vi håller Södermalm rullande.</h1>
-                    <p>Snabb service, ärliga priser och cyklar att låna när din egen står på lyft. Ekorren har lagat
+                    <p class="hero__text">Snabb service, ärliga priser och cyklar att låna när din egen står på lyft. Ekorren har lagat
                         cyklar på Skånegatan sedan 2011.</p>
-                    <div class="hero-cta">
-                        <a href="#">Boka en tid</a>
-                        <a href="#">Se tjänster & priser</a>
+                    <div class="hero__links">
+                        <a href="#" class="cta cta--primary">Boka en tid</a>
+                        <a href="#" class="cta cta--secondary">Se tjänster &amp; priser</a>
                     </div>
                 </div>
-
             </section>
 
             <section class="services">
                 <div class="card">
-                    <p class="eyebrow">01</p>
+                    <p class="card__eyebrow">01</p>
                     <h2>Cykelservice</h2>
-                    <p class="card-text">Grundservice, bromsar, växlar och kedja - klart samma dag i de flesta fall.</p>
-                    <a class="card-link" href="#">Se priser →</a>
+                    <p class="card__text">Grundservice, bromsar, växlar och kedja - klart samma dag i de flesta fall.</p>
+                    <a class="card__link" href="#">Se priser →</a>
                 </div>
 
                 <div class="card">
-                    <p class="eyebrow">02</p>
-                    <h2>Däck & punktering</h2>
-                    <p class="card-text">Byte och lagning medan du väntar, sju dagar i veckan.</p>
-                    <a class="card-link" href="#">Se priser →</a>
+                    <p class="card__eyebrow">02</p>
+                    <h2>Däck &amp; punktering</h2>
+                    <p class="card__text">Byte och lagning medan du väntar, sju dagar i veckan.</p>
+                    <a class="card__link" href="#">Se priser →</a>
                 </div>
 
                 <div class="card">
-                    <p class="eyebrow">03</p>
+                    <p class="card__eyebrow">03</p>
                     <h2>Cykeluthyrning</h2>
-                    <p class="card-text">Dagshyra eller helg - stadscyklar och lådcyklar, hjälm ingår.</p>
-                    <a class="card-link" href="#">Se priser →</a>
+                    <p class="card__text">Dagshyra eller helg - stadscyklar och lådcyklar, hjälm ingår.</p>
+                    <a class="card__link" href="#">Se priser →</a>
                 </div>
             </section>
 
             <section class="visit">
-                <div class="visit-info">
-                    <p>Adress</p>
-                    <p>Skånegatan 61, Stockholm</p>
+                <div class="visit__info">
+                    <p class="visit__heading">Adress</p>
+                    <p class="visit__text">Skånegatan 61, Stockholm</p>
                 </div>
-                <div class="opening-hours">
-                    <div class="visit-info">
-                        <p>Öppet vardagar</p>
-                        <p>10:00-18:00</p>
+
+                <div class="visit__hours">
+                    <div class="visit__info">
+                        <p class="visit__heading">Öppet vardagar</p>
+                        <p class="visit__text">10:00-18:00</p>
                     </div>
-                    <div class="visit-info">
-                        <p>Öppet helg</p>
-                        <p>11:00-15:00</p>
+
+                    <div class="visit__info">
+                        <p class="visit__heading">Öppet helg</p>
+                        <p class="visit__text">11:00-15:00</p>
                     </div>
                 </div>
 
