@@ -5,10 +5,15 @@
 header {
     @include flex-direction(row);
     
+    justify-content: space-between;
     gap: 2rem;
     align-items: center;
     padding: 2rem 1.5rem;
     border-bottom: 0.2px solid $color-border;
+
+    @include mq($bp-tablet) {
+        padding: 1.5rem 4rem;
+    }
 }
 
 .logo {
@@ -40,9 +45,17 @@ nav ul {
     flex-wrap: wrap;
     list-style: none;
     gap: 2rem;
+
+    @include mq($bp-tablet) {
+        gap: 2.5rem;
+    }
 }
 
 nav a {
     font-size: 1.1rem;
     color: $color-text;
+
+    @include mq($bp-tablet) {
+        font-size: 1.05rem;
+    }
 }

@@ -2,10 +2,16 @@
 header {
   display: flex;
   flex-direction: row;
+  justify-content: space-between;
   gap: 2rem;
   align-items: center;
   padding: 2rem 1.5rem;
   border-bottom: 0.2px solid #39443e;
+}
+@media (min-width: 768px) {
+  header {
+    padding: 1.5rem 4rem;
+  }
 }
 
 .logo {
@@ -35,10 +41,20 @@ nav ul {
   list-style: none;
   gap: 2rem;
 }
+@media (min-width: 768px) {
+  nav ul {
+    gap: 2.5rem;
+  }
+}
 
 nav a {
   font-size: 1.1rem;
   color: #9ca19c;
+}
+@media (min-width: 768px) {
+  nav a {
+    font-size: 1.05rem;
+  }
 }
 
 /* GENERAL */
@@ -60,6 +76,13 @@ body {
   gap: 3rem;
   padding: 3rem 1.2rem;
 }
+@media (min-width: 768px) {
+  .container {
+    max-width: 65rem;
+    margin: 0 auto;
+    padding: 4rem 1.2rem;
+  }
+}
 
 a {
   text-decoration: none;
@@ -71,6 +94,14 @@ a {
   flex-direction: column;
   gap: 1.5rem;
   margin-bottom: 1rem;
+}
+@media (min-width: 768px) {
+  .hero {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 7rem;
+    margin-bottom: 3rem;
+  }
 }
 .hero__image {
   position: relative;
@@ -103,15 +134,30 @@ a {
   flex-direction: column;
   gap: 1.2rem;
 }
+@media (min-width: 768px) {
+  .hero__content {
+    gap: 1rem;
+  }
+}
 .hero__content h1 {
   text-transform: uppercase;
   font-size: 2.5rem;
   color: #e9f0e9;
 }
+@media (min-width: 768px) {
+  .hero__content h1 {
+    font-size: 3rem;
+  }
+}
 .hero__text {
   font-size: 1.3rem;
   line-height: 1.5;
   margin-bottom: 0.5rem;
+}
+@media (min-width: 768px) {
+  .hero__text {
+    font-size: 1.2rem;
+  }
 }
 .hero__links {
   display: flex;
@@ -139,6 +185,12 @@ a {
   flex-direction: column;
   gap: 1.5rem;
 }
+@media (min-width: 768px) {
+  .services {
+    display: flex;
+    flex-direction: row;
+  }
+}
 
 .card {
   display: flex;
@@ -148,6 +200,11 @@ a {
   border: 0.2px solid #39443e;
   padding: 1.5rem;
   border-radius: 15px;
+}
+@media (min-width: 768px) {
+  .card {
+    flex: 1;
+  }
 }
 .card__eyebrow {
   color: #ff8a42;
@@ -163,9 +220,19 @@ a {
   line-height: 1.5;
   font-size: 1.1rem;
 }
+@media (min-width: 768px) {
+  .card__text {
+    font-size: 1rem;
+  }
+}
 .card__link {
   color: #e9f0e9;
   font-weight: 700;
+}
+@media (min-width: 768px) {
+  .card__link {
+    margin-top: auto;
+  }
 }
 
 /* OPENING HOURS */
@@ -178,10 +245,22 @@ a {
   border-radius: 15px;
   gap: 1.5rem;
 }
+@media (min-width: 768px) {
+  .visit {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
 .visit__hours {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+}
+@media (min-width: 768px) {
+  .visit__hours {
+    gap: 7rem;
+  }
 }
 .visit__info {
   display: flex;
@@ -197,6 +276,11 @@ a {
   color: #e9f0e9;
   font-size: 1.3rem;
   font-weight: 600;
+}
+@media (min-width: 768px) {
+  .visit__text {
+    font-size: 1.2rem;
+  }
 }
 .visit a {
   color: #e9f0e9;
@@ -218,61 +302,7 @@ footer {
   padding: 2rem 1.2rem;
   border-top: 0.2px solid #39443e;
 }
-
-@media screen and (min-width: 768px) {
-  header {
-    justify-content: space-between;
-    padding: 1.5rem 4rem;
-  }
-  nav ul {
-    gap: 2.5rem;
-  }
-  nav a {
-    font-size: 1.05rem;
-  }
-  .container {
-    max-width: 65rem;
-    margin: 0 auto;
-    padding: 4rem 1.2rem;
-  }
-  .hero {
-    display: flex;
-    flex-direction: row-reverse;
-    gap: 7rem;
-    margin-bottom: 3rem;
-  }
-  .hero__content {
-    gap: 1rem;
-  }
-  .hero__content h1 {
-    font-size: 3rem;
-  }
-  .hero__text {
-    font-size: 1.2rem;
-  }
-  .services {
-    flex-direction: row;
-  }
-  .card {
-    flex: 1;
-  }
-  .card__text {
-    font-size: 1rem;
-  }
-  .card__link {
-    margin-top: auto;
-  }
-  .visit {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-  }
-  .visit__hours {
-    gap: 7rem;
-  }
-  .visit__text {
-    font-size: 1.2rem;
-  }
+@media (min-width: 768px) {
   footer {
     display: flex;
     flex-direction: row;
@@ -280,6 +310,7 @@ footer {
     padding: 2rem 3rem;
   }
 }
+
 @media screen and (min-width: 768px) and (max-width: 953px) {
   .hero {
     gap: 1rem;

@@ -20,6 +20,12 @@ body {
     
     gap: 3rem;
     padding: 3rem 1.2rem;
+
+    @include mq($bp-tablet) {
+        max-width: 65rem;
+        margin: 0 auto;
+        padding: 4rem 1.2rem;
+    }
 }
 
 a {
@@ -32,6 +38,13 @@ a {
     
     gap: 1.5rem;
     margin-bottom: 1rem;
+
+    @include mq($bp-tablet) {
+        @include flex-direction(row-reverse);
+        
+        gap: 7rem;
+        margin-bottom: 3rem;
+    }
 
     &__image {
         position: relative;
@@ -66,18 +79,30 @@ a {
         @include flex-direction(column);
         
         gap: 1.2rem;
+
+        @include mq($bp-tablet) {
+            gap: 1rem;
+        }
     }
 
     &__content h1 {
         text-transform: uppercase;
         font-size: 2.5rem;
         color: $color-heading;
+
+        @include mq($bp-tablet) {
+            font-size: 3rem;
+        }
     }
 
     &__text {
         font-size: 1.3rem;
         line-height: 1.5;
         margin-bottom: 0.5rem;
+
+        @include mq($bp-tablet) {
+            font-size: 1.2rem;
+        }
     }
 
     &__links {
@@ -108,6 +133,10 @@ a {
     @include flex-direction(column);
     
     gap: 1.5rem;
+
+    @include mq($bp-tablet) {
+        @include flex-direction(row);
+    }
 }
 
 .card {
@@ -118,6 +147,10 @@ a {
     border: 0.2px solid $color-border;
     padding: 1.5rem;
     border-radius: 15px;
+
+    @include mq($bp-tablet) {
+        flex: 1;
+    }
 
     &__eyebrow {
         color: $color-accent;
@@ -134,11 +167,19 @@ a {
     &__text {
         line-height: 1.5;
         font-size: 1.1rem;
+
+        @include mq($bp-tablet) {
+            font-size: 1rem;
+        }
     }
 
     &__link {
         color: $color-heading;
         font-weight: 700;
+
+        @include mq($bp-tablet) {
+            margin-top: auto;
+        }
     }
 }
 
@@ -152,10 +193,20 @@ a {
     border-radius: 15px;
     gap: 1.5rem;
 
+    @include mq($bp-tablet) {
+        @include flex-direction(row);
+        
+        justify-content: space-between;
+    }
+
     &__hours {
         @include flex-direction(row);
         
         justify-content: space-between;
+
+        @include mq($bp-tablet) {
+            gap: 7rem;
+        }
     }
 
     &__info {
@@ -174,6 +225,10 @@ a {
         color: $color-heading;
         font-size: 1.3rem;
         font-weight: 600;
+
+        @include mq($bp-tablet) {
+            font-size: 1.2rem;
+        }
     }
 
     & a {
@@ -196,78 +251,8 @@ footer {
     background: $color-secondary-bg;
     padding: 2rem 1.2rem;
     border-top: 0.2px solid $color-border;
-}
 
-@media screen and (min-width: 768px) {
-    header {
-        justify-content: space-between;
-        padding: 1.5rem 4rem;
-    }
-
-    nav ul {
-        gap: 2.5rem;
-    }
-
-    nav a {
-        font-size: 1.05rem;
-    }
-
-    .container {
-        max-width: 65rem;
-        margin: 0 auto;
-        padding: 4rem 1.2rem;
-    }
-
-    .hero {
-        @include flex-direction(row-reverse);
-        
-        gap: 7rem;
-        margin-bottom: 3rem;
-    }
-
-    .hero__content {
-        gap: 1rem;
-    }
-
-    .hero__content h1 {
-        font-size: 3rem;
-    }
-
-    .hero__text {
-        font-size: 1.2rem;
-    }
-
-    .services {
-        flex-direction: row;
-    }
-
-    .card {
-        flex: 1;
-    }
-
-    .card__text {
-        font-size: 1rem;
-    }
-
-    .card__link {
-        margin-top: auto;
-    }
-
-    .visit {
-        @include flex-direction(row);
-        
-        justify-content: space-between;
-    }
-
-    .visit__hours {
-        gap: 7rem;
-    }
-
-    .visit__text {
-        font-size: 1.2rem;
-    }
-
-    footer {
+    @include mq($bp-tablet) {
         @include flex-direction(row);
         
         justify-content: space-between;
