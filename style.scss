@@ -1,13 +1,6 @@
-/* GENERAL */
-:root {
-    --color-bg: #1A211D;
-    --color-secondary-bg: #20281F;
-    --color-accent: #FF8A42;
-    --color-heading: #E9F0E9;
-    --color-text: #9CA19C;
-    --color-border: #39443E;
-}
+@use "variables.scss" as *;
 
+/* GENERAL */
 * {
     margin: 0;
     padding: 0;
@@ -15,8 +8,8 @@
 }
 
 body {
-    background: var(--color-bg);
-    color: var(--color-text);
+    background: $color-bg;
+    color: $color-text;
     font-family: "Karla", sans-serif;
 }
 
@@ -37,7 +30,7 @@ header {
     gap: 2rem;
     align-items: center;
     padding: 2rem 1.5rem;
-    border-bottom: 0.2px solid var(--color-border);
+    border-bottom: 0.2px solid $color-border;
 }
 
 .logo {
@@ -53,7 +46,7 @@ header {
 .logo__name {
     font-size: 1.5rem;
     text-transform: uppercase;
-    color: var(--color-heading);
+    color: $color-heading;
     margin-bottom: 0.1rem;
 }
 
@@ -71,7 +64,7 @@ nav ul {
 
 nav a {
     font-size: 1.1rem;
-    color: var(--color-text);
+    color: $color-text;
 }
 
 /* HERO */
@@ -96,7 +89,7 @@ nav a {
     position: absolute;
     top: 18px;
     right: 18px;
-    background: #1a211d;
+    background: $color-bg;
     padding: 0.4rem 0.8rem;
     text-transform: uppercase;
     font-size: 0.75rem;
@@ -120,7 +113,7 @@ nav a {
 .hero__content h1 {
     text-transform: uppercase;
     font-size: 2.5rem;
-    color: var(--color-heading);
+    color: $color-heading;
 }
 
 .hero__text {
@@ -141,13 +134,13 @@ nav a {
 }
 
 .cta--primary {
-    color: var(--color-bg);
-    background: var(--color-accent);
+    color: $color-bg;
+    background: $color-accent;
 }
 
 .cta--secondary {
-    color: var(--color-heading);
-    border: 0.2px solid var(--color-border);
+    color: $color-heading;
+    border: 0.2px solid $color-border;
 }
 
 /* SERVICES */
@@ -161,21 +154,21 @@ nav a {
     display: flex;
     flex-direction: column;
     gap: 0.7rem;
-    background: var(--color-secondary-bg);
-    border: 0.2px solid var(--color-border);
+    background: $color-secondary-bg;
+    border: 0.2px solid $color-border;
     padding: 1.5rem;
     border-radius: 15px;
 }
 
 .card__eyebrow {
-    color: var(--color-accent);
+    color: $color-accent;
     font-family: "Fragment Mono", monospace;
     font-size: 0.8rem;
 }
 
 .card h2 {
     font-family: "Big Shoulders", sans-serif;
-    color: var(--color-heading);
+    color: $color-heading;
     font-size: 1.1rem;
 }
 
@@ -185,7 +178,7 @@ nav a {
 }
 
 .card__link {
-    color: var(--color-heading);
+    color: $color-heading;
     font-weight: 700;
 }
 
@@ -193,8 +186,8 @@ nav a {
 .visit {
     display: flex;
     flex-direction: column;
-    background: var(--color-secondary-bg);
-    border: 0.2px solid var(--color-border);
+    background: $color-secondary-bg;
+    border: 0.2px solid $color-border;
     padding: 1.5rem;
     border-radius: 15px;
     gap: 1.5rem;
@@ -218,14 +211,14 @@ nav a {
 }
 
 .visit__text {
-    color: var(--color-heading);
+    color: $color-heading;
     font-size: 1.3rem;
     font-weight: 600;
 }
 
 .visit a {
-    color: var(--color-heading);
-    border: 0.2px solid var(--color-border);
+    color: $color-heading;
+    border: 0.2px solid $color-border;
     align-self: flex-start;
     padding: 0.8rem 1.5rem;
     border-radius: 10px;
@@ -239,9 +232,9 @@ footer {
     gap: 0.8rem;
     font-family: "Fragment Mono", monospace;
     font-size: 0.85rem;
-    background: var(--color-secondary-bg);
+    background: $color-secondary-bg;
     padding: 2rem 1.2rem;
-    border-top: 0.2px solid var(--color-border);
+    border-top: 0.2px solid $color-border;
 }
 
 @media screen and (min-width: 768px) {
