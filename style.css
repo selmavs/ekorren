@@ -174,9 +174,15 @@ a {
   color: #1a211d;
   background: #ff8a42;
 }
+.cta--primary:hover {
+  background: rgb(255, 122.2142857143, 40.5);
+}
 .cta--secondary {
   color: #e9f0e9;
   border: 0.2px solid #39443e;
+}
+.cta--secondary:hover {
+  background: rgb(14.7627118644, 18.7372881356, 16.4661016949);
 }
 
 /* SERVICES */
@@ -228,6 +234,11 @@ a {
 .card__link {
   color: #e9f0e9;
   font-weight: 700;
+}
+.card__link:hover {
+  color: hsl(120, 18.9189189189%, 192.7450980392%);
+  text-decoration: underline;
+  text-underline-offset: 5px;
 }
 @media (min-width: 768px) {
   .card__link {
