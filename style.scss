@@ -12,7 +12,7 @@
 body {
     background: $color-bg;
     color: $color-text;
-    font-family: "Karla", sans-serif;
+    font-family: $font-main;
 }
 
 .container {
@@ -64,7 +64,7 @@ a {
         padding: 0.4rem 0.8rem;
         text-transform: uppercase;
         font-size: 0.75rem;
-        font-family: "Fragment Mono", monospace;
+        font-family: $font-secondary;
         color: #47a07c;
         border-radius: 20px;
     }
@@ -154,12 +154,12 @@ a {
 
     &__eyebrow {
         color: $color-accent;
-        font-family: "Fragment Mono", monospace;
+        font-family: $font-secondary;
         font-size: 0.8rem;
     }
 
     & h2 {
-        font-family: "Big Shoulders", sans-serif;
+        font-family: $font-heading;
         color: $color-heading;
         font-size: 1.1rem;
     }
@@ -216,7 +216,7 @@ a {
     }
 
     &__heading {
-        font-family: "Fragment Mono", monospace;
+        font-family: $font-secondary;
         text-transform: uppercase;
         font-size: 0.75rem;
     }
@@ -246,7 +246,7 @@ footer {
     @include flex-direction(column);
     
     gap: 0.8rem;
-    font-family: "Fragment Mono", monospace;
+    font-family: $font-secondary;
     font-size: 0.85rem;
     background: $color-secondary-bg;
     padding: 2rem 1.2rem;
