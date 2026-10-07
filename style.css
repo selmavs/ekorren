@@ -36,18 +36,15 @@ header {
   align-items: center;
   gap: 0.6rem;
 }
-
 .logo svg {
   flex-shrink: 0;
 }
-
 .logo__name {
   font-size: 1.5rem;
   text-transform: uppercase;
   color: #e9f0e9;
   margin-bottom: 0.1rem;
 }
-
 .logo__service {
   font-size: 0.75rem;
   text-transform: uppercase;
@@ -72,7 +69,6 @@ nav a {
   gap: 1.5rem;
   margin-bottom: 1rem;
 }
-
 .hero__image {
   position: relative;
   background: linear-gradient(135deg, #7bb885, #47a07c);
@@ -82,7 +78,6 @@ nav a {
   max-width: 26rem;
   align-self: center;
 }
-
 .hero__image-text {
   position: absolute;
   top: 18px;
@@ -95,31 +90,26 @@ nav a {
   color: #47a07c;
   border-radius: 20px;
 }
-
 .hero__image svg {
   position: absolute;
   top: 105px;
   left: 20px;
 }
-
 .hero__content {
   display: flex;
   flex-direction: column;
   gap: 1.2rem;
 }
-
 .hero__content h1 {
   text-transform: uppercase;
   font-size: 2.5rem;
   color: #e9f0e9;
 }
-
 .hero__text {
   font-size: 1.3rem;
   line-height: 1.5;
   margin-bottom: 0.5rem;
 }
-
 .hero__links {
   display: flex;
   gap: 0.8rem;
@@ -130,12 +120,10 @@ nav a {
   border-radius: 10px;
   font-weight: 700;
 }
-
 .cta--primary {
   color: #1a211d;
   background: #ff8a42;
 }
-
 .cta--secondary {
   color: #e9f0e9;
   border: 0.2px solid #39443e;
@@ -157,24 +145,20 @@ nav a {
   padding: 1.5rem;
   border-radius: 15px;
 }
-
 .card__eyebrow {
   color: #ff8a42;
   font-family: "Fragment Mono", monospace;
   font-size: 0.8rem;
 }
-
 .card h2 {
   font-family: "Big Shoulders", sans-serif;
   color: #e9f0e9;
   font-size: 1.1rem;
 }
-
 .card__text {
   line-height: 1.5;
   font-size: 1.1rem;
 }
-
 .card__link {
   color: #e9f0e9;
   font-weight: 700;
@@ -190,30 +174,25 @@ nav a {
   border-radius: 15px;
   gap: 1.5rem;
 }
-
 .visit__hours {
   display: flex;
   justify-content: space-between;
 }
-
 .visit__info {
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
 }
-
 .visit__heading {
   font-family: "Fragment Mono", monospace;
   text-transform: uppercase;
   font-size: 0.75rem;
 }
-
 .visit__text {
   color: #e9f0e9;
   font-size: 1.3rem;
   font-weight: 600;
 }
-
 .visit a {
   color: #e9f0e9;
   border: 0.2px solid #39443e;

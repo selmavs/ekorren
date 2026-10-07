@@ -37,22 +37,22 @@ header {
     display: flex;
     align-items: center;
     gap: 0.6rem;
-}
 
-.logo svg {
-    flex-shrink: 0;
-}
+    & svg {
+        flex-shrink: 0;
+    }
 
-.logo__name {
-    font-size: 1.5rem;
-    text-transform: uppercase;
-    color: $color-heading;
-    margin-bottom: 0.1rem;
-}
+    &__name {
+        font-size: 1.5rem;
+        text-transform: uppercase;
+        color: $color-heading;
+        margin-bottom: 0.1rem;
+    }
 
-.logo__service {
-    font-size: 0.75rem;
-    text-transform: uppercase;
+    &__service {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+    }
 }
 
 nav ul {
@@ -73,74 +73,74 @@ nav a {
     flex-direction: column;
     gap: 1.5rem;
     margin-bottom: 1rem;
-}
 
-.hero__image {
-    position: relative;
-    background: linear-gradient(135deg, #7bb885, #47a07c);
-    border-radius: 18px;
-    width: 100%;
-    min-height: 20rem;
-    max-width: 26rem;
-    align-self: center;
-}
+    &__image {
+        position: relative;
+        background: linear-gradient(135deg, #7bb885, #47a07c);
+        border-radius: 18px;
+        width: 100%;
+        min-height: 20rem;
+        max-width: 26rem;
+        align-self: center;
+    }
 
-.hero__image-text {
-    position: absolute;
-    top: 18px;
-    right: 18px;
-    background: $color-bg;
-    padding: 0.4rem 0.8rem;
-    text-transform: uppercase;
-    font-size: 0.75rem;
-    font-family: "Fragment Mono", monospace;
-    color: #47a07c;
-    border-radius: 20px;
-}
+    &__image-text {
+        position: absolute;
+        top: 18px;
+        right: 18px;
+        background: $color-bg;
+        padding: 0.4rem 0.8rem;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        font-family: "Fragment Mono", monospace;
+        color: #47a07c;
+        border-radius: 20px;
+    }
 
-.hero__image svg {
-    position: absolute;
-    top: 105px;
-    left: 20px;
-}
+    &__image svg {
+        position: absolute;
+        top: 105px;
+        left: 20px;
+    }
 
-.hero__content {
-    display: flex;
-    flex-direction: column;
-    gap: 1.2rem;
-}
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+    }
 
-.hero__content h1 {
-    text-transform: uppercase;
-    font-size: 2.5rem;
-    color: $color-heading;
-}
+    &__content h1 {
+        text-transform: uppercase;
+        font-size: 2.5rem;
+        color: $color-heading;
+    }
 
-.hero__text {
-    font-size: 1.3rem;
-    line-height: 1.5;
-    margin-bottom: 0.5rem;
-}
+    &__text {
+        font-size: 1.3rem;
+        line-height: 1.5;
+        margin-bottom: 0.5rem;
+    }
 
-.hero__links {
-    display: flex;
-    gap: 0.8rem;
+    &__links {
+        display: flex;
+        gap: 0.8rem;
+    }
 }
 
 .cta {
     padding: 0.8rem 1.5rem;
     border-radius: 10px;
     font-weight: 700;
-}
 
-.cta--primary {
-    color: $color-bg;
-    background: $color-accent;
-}
+    &--primary {
+        color: $color-bg;
+        background: $color-accent;
+    }
 
-.cta--secondary {
-    color: $color-heading;
-    border: 0.2px solid $color-border;
+    &--secondary {
+        color: $color-heading;
+        border: 0.2px solid $color-border;
+    }
 }
 
 /* SERVICES */
@@ -158,28 +158,28 @@ nav a {
     border: 0.2px solid $color-border;
     padding: 1.5rem;
     border-radius: 15px;
-}
 
-.card__eyebrow {
-    color: $color-accent;
-    font-family: "Fragment Mono", monospace;
-    font-size: 0.8rem;
-}
+    &__eyebrow {
+        color: $color-accent;
+        font-family: "Fragment Mono", monospace;
+        font-size: 0.8rem;
+    }
 
-.card h2 {
-    font-family: "Big Shoulders", sans-serif;
-    color: $color-heading;
-    font-size: 1.1rem;
-}
+    & h2 {
+        font-family: "Big Shoulders", sans-serif;
+        color: $color-heading;
+        font-size: 1.1rem;
+    }
 
-.card__text {
-    line-height: 1.5;
-    font-size: 1.1rem;
-}
+    &__text {
+        line-height: 1.5;
+        font-size: 1.1rem;
+    }
 
-.card__link {
-    color: $color-heading;
-    font-weight: 700;
+    &__link {
+        color: $color-heading;
+        font-weight: 700;
+    }
 }
 
 /* OPENING HOURS */
@@ -191,38 +191,38 @@ nav a {
     padding: 1.5rem;
     border-radius: 15px;
     gap: 1.5rem;
-}
 
-.visit__hours {
-    display: flex;
-    justify-content: space-between;
-}
+    &__hours {
+        display: flex;
+        justify-content: space-between;
+    }
 
-.visit__info {
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
-}
+    &__info {
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+    }
 
-.visit__heading {
-    font-family: "Fragment Mono", monospace;
-    text-transform: uppercase;
-    font-size: 0.75rem;
-}
+    &__heading {
+        font-family: "Fragment Mono", monospace;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+    }
 
-.visit__text {
-    color: $color-heading;
-    font-size: 1.3rem;
-    font-weight: 600;
-}
+    &__text {
+        color: $color-heading;
+        font-size: 1.3rem;
+        font-weight: 600;
+    }
 
-.visit a {
-    color: $color-heading;
-    border: 0.2px solid $color-border;
-    align-self: flex-start;
-    padding: 0.8rem 1.5rem;
-    border-radius: 10px;
-    font-weight: 700;
+    & a {
+        color: $color-heading;
+        border: 0.2px solid $color-border;
+        align-self: flex-start;
+        padding: 0.8rem 1.5rem;
+        border-radius: 10px;
+        font-weight: 700;
+    }
 }
 
 /* FOOTER */
