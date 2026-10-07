@@ -9,8 +9,9 @@
 ## Syfte
 
 Projektet är skapat för att öva på:
-- mobile-first
-- responsiv layout
-- semantisk HTML-struktur
+- Mobile-first
+- Responsiv layout
+- Semantisk HTML-struktur
 - SASS
-- variabler, nesting, partials och mixins
+- Variabler, nesting, partials och mixins
+- Bygga webbplatsen utifrån en mockup
