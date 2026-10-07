@@ -179,7 +179,7 @@ a {
   background: #ff8a42;
 }
 .cta--primary:hover {
-  background: rgb(255, 122.2142857143, 40.5);
+  background: rgb(255, 131.6857142857, 55.8);
 }
 .cta--secondary {
   color: #e9f0e9;
@@ -240,7 +240,7 @@ a {
   font-weight: 700;
 }
 .card__link:hover {
-  color: hsl(120, 18.9189189189%, 192.7450980392%);
+  color: hsl(120, 18.9189189189%, 142.7450980392%);
   text-decoration: underline;
   text-underline-offset: 5px;
 }
@@ -304,6 +304,9 @@ a {
   padding: 0.8rem 1.5rem;
   border-radius: 10px;
   font-weight: 700;
+}
+.visit a:hover {
+  background: rgb(21.5050847458, 27.2949152542, 23.986440678);
 }
 
 /* FOOTER */
