@@ -124,7 +124,7 @@ a {
 
     &--secondary {
         color: $color-heading;
-        border: 0.2px solid $color-border;
+        border: $border;
     }
 }
 
@@ -144,7 +144,7 @@ a {
     
     gap: 0.7rem;
     background: $color-secondary-bg;
-    border: 0.2px solid $color-border;
+    border: $border;
     padding: 1.5rem;
     border-radius: 15px;
 
@@ -188,7 +188,7 @@ a {
     @include flex-direction(column);
     
     background: $color-secondary-bg;
-    border: 0.2px solid $color-border;
+    border: $border;
     padding: 1.5rem;
     border-radius: 15px;
     gap: 1.5rem;
@@ -233,7 +233,7 @@ a {
 
     & a {
         color: $color-heading;
-        border: 0.2px solid $color-border;
+        border: $border;
         align-self: flex-start;
         padding: 0.8rem 1.5rem;
         border-radius: 10px;
@@ -250,7 +250,7 @@ footer {
     font-size: 0.85rem;
     background: $color-secondary-bg;
     padding: 2rem 1.2rem;
-    border-top: 0.2px solid $color-border;
+    border-top: $border;
 
     @include mq($bp-tablet) {
         @include flex-direction(row);
