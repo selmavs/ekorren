@@ -1,0 +1,333 @@
+/* GENERAL */
+:root {
+    --color-bg: #1A211D;
+    --color-secondary-bg: #20281F;
+    --color-accent: #FF8A42;
+    --color-heading: #E9F0E9;
+    --color-text: #9CA19C;
+    --color-border: #39443E;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: "Karla", sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 3rem 1.2rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    padding: 2rem 1.5rem;
+    border-bottom: 0.2px solid var(--color-border);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.logo svg {
+    flex-shrink: 0;
+}
+
+.logo__name {
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    color: var(--color-heading);
+    margin-bottom: 0.1rem;
+}
+
+.logo__service {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav a {
+    font-size: 1.1rem;
+    color: var(--color-text);
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero__image {
+    position: relative;
+    background: linear-gradient(135deg, #7bb885, #47a07c);
+    border-radius: 18px;
+    width: 100%;
+    min-height: 20rem;
+    max-width: 26rem;
+    align-self: center;
+}
+
+.hero__image-text {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    background: #1a211d;
+    padding: 0.4rem 0.8rem;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-family: "Fragment Mono", monospace;
+    color: #47a07c;
+    border-radius: 20px;
+}
+
+.hero__image svg {
+    position: absolute;
+    top: 105px;
+    left: 20px;
+}
+
+.hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.hero__content h1 {
+    text-transform: uppercase;
+    font-size: 2.5rem;
+    color: var(--color-heading);
+}
+
+.hero__text {
+    font-size: 1.3rem;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+}
+
+.hero__links {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.cta {
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.cta--primary {
+    color: var(--color-bg);
+    background: var(--color-accent);
+}
+
+.cta--secondary {
+    color: var(--color-heading);
+    border: 0.2px solid var(--color-border);
+}
+
+/* SERVICES */
+.services {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    background: var(--color-secondary-bg);
+    border: 0.2px solid var(--color-border);
+    padding: 1.5rem;
+    border-radius: 15px;
+}
+
+.card__eyebrow {
+    color: var(--color-accent);
+    font-family: "Fragment Mono", monospace;
+    font-size: 0.8rem;
+}
+
+.card h2 {
+    font-family: "Big Shoulders", sans-serif;
+    color: var(--color-heading);
+    font-size: 1.1rem;
+}
+
+.card__text {
+    line-height: 1.5;
+    font-size: 1.1rem;
+}
+
+.card__link {
+    color: var(--color-heading);
+    font-weight: 700;
+}
+
+/* OPENING HOURS */
+.visit {
+    display: flex;
+    flex-direction: column;
+    background: var(--color-secondary-bg);
+    border: 0.2px solid var(--color-border);
+    padding: 1.5rem;
+    border-radius: 15px;
+    gap: 1.5rem;
+}
+
+.visit__hours {
+    display: flex;
+    justify-content: space-between;
+}
+
+.visit__info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.visit__heading {
+    font-family: "Fragment Mono", monospace;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+.visit__text {
+    color: var(--color-heading);
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.visit a {
+    color: var(--color-heading);
+    border: 0.2px solid var(--color-border);
+    align-self: flex-start;
+    padding: 0.8rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    font-family: "Fragment Mono", monospace;
+    font-size: 0.85rem;
+    background: var(--color-secondary-bg);
+    padding: 2rem 1.2rem;
+    border-top: 0.2px solid var(--color-border);
+}
+
+@media screen and (min-width: 768px) {
+    header {
+        justify-content: space-between;
+        padding: 1.5rem 4rem;
+    }
+
+    nav ul {
+        gap: 2.5rem;
+    }
+
+    nav a {
+        font-size: 1.05rem;
+    }
+
+    .container {
+        max-width: 65rem;
+        margin: 0 auto;
+        padding: 4rem 1.2rem;
+    }
+
+    .hero {
+        flex-direction: row-reverse;
+        gap: 7rem;
+        margin-bottom: 3rem;
+    }
+
+    .hero__content {
+        gap: 1rem
+    }
+
+    .hero__content h1 {
+        font-size: 3rem;
+    }
+
+    .hero__text {
+        font-size: 1.2rem;
+    }
+
+    .services {
+        flex-direction: row;
+    }
+
+    .card {
+        flex: 1;
+    }
+
+    .card__text {
+        font-size: 1rem;
+    }
+
+    .card__link {
+        margin-top: auto;
+    }
+
+    .visit {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .visit__hours {
+        gap: 7rem;
+    }
+
+    .visit__text {
+        font-size: 1.2rem;
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 2rem 3rem;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 953px) {
+    .hero {
+        gap: 1rem;
+    }
+
+    .hero__content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero__image {
+        flex-shrink: 0;
+    }
+}
