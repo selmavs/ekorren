@@ -25,6 +25,7 @@ a {
 /* HEADER */
 header {
   display: flex;
+  flex-direction: row;
   gap: 2rem;
   align-items: center;
   padding: 2rem 1.5rem;
@@ -33,6 +34,7 @@ header {
 
 .logo {
   display: flex;
+  flex-direction: row;
   align-items: center;
   gap: 0.6rem;
 }
@@ -52,6 +54,7 @@ header {
 
 nav ul {
   display: flex;
+  flex-direction: row;
   flex-wrap: wrap;
   list-style: none;
   gap: 2rem;
@@ -112,6 +115,7 @@ nav a {
 }
 .hero__links {
   display: flex;
+  flex-direction: row;
   gap: 0.8rem;
 }
 
@@ -176,6 +180,7 @@ nav a {
 }
 .visit__hours {
   display: flex;
+  flex-direction: row;
   justify-content: space-between;
 }
 .visit__info {
@@ -231,6 +236,7 @@ footer {
     padding: 4rem 1.2rem;
   }
   .hero {
+    display: flex;
     flex-direction: row-reverse;
     gap: 7rem;
     margin-bottom: 3rem;
@@ -257,6 +263,7 @@ footer {
     margin-top: auto;
   }
   .visit {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
   }
@@ -267,6 +274,7 @@ footer {
     font-size: 1.2rem;
   }
   footer {
+    display: flex;
     flex-direction: row;
     justify-content: space-between;
     padding: 2rem 3rem;
