@@ -1,5 +1,6 @@
 @use "variables.scss" as *;
 @use "mixins.scss" as *;
+@use "header.scss" as *;
 
 /* GENERAL */
 * {
@@ -23,52 +24,6 @@ body {
 
 a {
     text-decoration: none;
-}
-
-/* HEADER */
-header {
-    @include flex-direction(row);
-    
-    gap: 2rem;
-    align-items: center;
-    padding: 2rem 1.5rem;
-    border-bottom: 0.2px solid $color-border;
-}
-
-.logo {
-    @include flex-direction(row);
-    
-    align-items: center;
-    gap: 0.6rem;
-
-    & svg {
-        flex-shrink: 0;
-    }
-
-    &__name {
-        font-size: 1.5rem;
-        text-transform: uppercase;
-        color: $color-heading;
-        margin-bottom: 0.1rem;
-    }
-
-    &__service {
-        font-size: 0.75rem;
-        text-transform: uppercase;
-    }
-}
-
-nav ul {
-    @include flex-direction(row);
-    
-    flex-wrap: wrap;
-    list-style: none;
-    gap: 2rem;
-}
-
-nav a {
-    font-size: 1.1rem;
-    color: $color-text;
 }
 
 /* HERO */
