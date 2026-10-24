@@ -4,7 +4,9 @@
 
 ![Desktop Preview](images/ekorren-preview.png)
 
----
+## Live demo
+
+[Öppna sidan](https://selmavs.github.io/ekorren/)
 
 ## Syfte
 
